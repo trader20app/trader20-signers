@@ -1,0 +1,64 @@
+{
+  "repo": "/home/deepseek/projects/trader20-farm",
+  "commit": "25d645096bf29ba1588f4c62f1b474b6416740e6",
+  "sourceCommit": "25d645096bf29ba1588f4c62f1b474b6416740e6",
+  "goVersion": "go version go1.23.1 linux/amd64",
+  "binaries": {
+    "lighter-bridge-linux-amd64": {
+      "path": "lighter-bridge-linux-amd64",
+      "sha256": "9b112d80b4c4441d5a9f32a7295af9dbf709e4528daee1580758afc660c69d45",
+      "bytes": 4284551,
+      "size": 4284551,
+      "profile": "free+pro"
+    },
+    "lighter-bridge-linux-arm64": {
+      "path": "lighter-bridge-linux-arm64",
+      "sha256": "556f0ea317b15e75d9bbe99fc13dad3b57d1d85a942cc80670dadd538f6e14e1",
+      "bytes": 4194439,
+      "size": 4194439,
+      "profile": "free+pro"
+    },
+    "lighter-bridge-darwin-arm64": {
+      "path": "lighter-bridge-darwin-arm64",
+      "sha256": "291214a6a819ee07bff28b028bb4740bc6e7842984ec0e649725577bee4e67e4",
+      "bytes": 4220082,
+      "size": 4220082,
+      "profile": "free+pro"
+    },
+    "lighter-bridge-darwin-amd64": {
+      "path": "lighter-bridge-darwin-amd64",
+      "sha256": "7545c6ec18747abb8b78408a0c14747f80ac77376df9731c7c90283681feb9f2",
+      "bytes": 4363264,
+      "size": 4363264,
+      "profile": "free+pro"
+    },
+    "lighter-withdraw-linux-amd64": {
+      "path": "lighter-withdraw-linux-amd64",
+      "sha256": "87b4305c18373ae1d8edf17a63476bc7395170fe8dd07d83c3554596a134adf1",
+      "bytes": 7413895,
+      "size": 7413895,
+      "profile": "pro"
+    },
+    "lighter-withdraw-linux-arm64": {
+      "path": "lighter-withdraw-linux-arm64",
+      "sha256": "8848467f620e7ac038de9070c6f4e8fd7c1c545709fc25cb9432e608dba5aafa",
+      "bytes": 7143559,
+      "size": 7143559,
+      "profile": "pro"
+    },
+    "lighter-withdraw-darwin-arm64": {
+      "path": "lighter-withdraw-darwin-arm64",
+      "sha256": "3fb8c17d583f3c31f6c48b2d09658df50d9dcd0b75904c2c1de2ed0bd09387ec",
+      "bytes": 7231522,
+      "size": 7231522,
+      "profile": "pro"
+    },
+    "lighter-withdraw-darwin-amd64": {
+      "path": "lighter-withdraw-darwin-amd64",
+      "sha256": "f9ec34618c4a7a31aee6787f9635b7c1316c5fa6a2edd93fa3060420bd1930da",
+      "bytes": 7572656,
+      "size": 7572656,
+      "profile": "pro"
+    }
+  }
+}
