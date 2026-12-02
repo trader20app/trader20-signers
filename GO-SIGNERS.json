@@ -1,8 +1,8 @@
 {
-  "repo": "/home/deepseek/projects/trader20-farm",
+  "repo": "chip-demi/trader20-farm",
   "commit": "25d645096bf29ba1588f4c62f1b474b6416740e6",
   "sourceCommit": "25d645096bf29ba1588f4c62f1b474b6416740e6",
-  "goVersion": "go version go1.23.1 linux/amd64",
+  "goVersion": "go1.23.1",
   "binaries": {
     "lighter-bridge-linux-amd64": {
       "path": "lighter-bridge-linux-amd64",
