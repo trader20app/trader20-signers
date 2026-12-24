@@ -6,37 +6,37 @@
   "binaries": {
     "lighter-bridge-linux-amd64": {
       "path": "lighter-bridge-linux-amd64",
-      "sha256": "9b112d80b4c4441d5a9f32a7295af9dbf709e4528daee1580758afc660c69d45",
-      "bytes": 4284551,
-      "size": 4284551,
+      "sha256": "e426369a88a36c371c84f41905953953ed7ee2e3c8d09c1639d5450aea877738",
+      "bytes": 3588231,
+      "size": 3588231,
       "profile": "free+pro"
     },
     "lighter-bridge-linux-arm64": {
       "path": "lighter-bridge-linux-arm64",
-      "sha256": "556f0ea317b15e75d9bbe99fc13dad3b57d1d85a942cc80670dadd538f6e14e1",
-      "bytes": 4194439,
-      "size": 4194439,
+      "sha256": "bd57e03c6d846e13454e52718b8d58b73a58e3edd0f0028e1f9dd6df7c1d6c78",
+      "bytes": 3539079,
+      "size": 3539079,
       "profile": "free+pro"
     },
     "lighter-bridge-darwin-arm64": {
       "path": "lighter-bridge-darwin-arm64",
-      "sha256": "291214a6a819ee07bff28b028bb4740bc6e7842984ec0e649725577bee4e67e4",
-      "bytes": 4220082,
-      "size": 4220082,
+      "sha256": "a343943e02ef1c5239247d93d1c3f8de9140177a012bb40516d198e2e322eb72",
+      "bytes": 3554978,
+      "size": 3554978,
       "profile": "free+pro"
     },
     "lighter-bridge-darwin-amd64": {
       "path": "lighter-bridge-darwin-amd64",
-      "sha256": "7545c6ec18747abb8b78408a0c14747f80ac77376df9731c7c90283681feb9f2",
-      "bytes": 4363264,
-      "size": 4363264,
+      "sha256": "1b43ce435e142a31e3529ed74c89588415eb420221fc43197e378d5c44419f34",
+      "bytes": 3645968,
+      "size": 3645968,
       "profile": "free+pro"
     },
     "lighter-bridge-windows-amd64": {
       "path": "lighter-bridge-windows-amd64.exe",
-      "sha256": "d6cf1a14fe222fbba41bd923c21ba006dd6a2156c146e547601c099df9583fa9",
-      "bytes": 4631552,
-      "size": 4631552,
+      "sha256": "acbc4de55fa5783b92e9080f6ff48f74f6c53cffb992ac3a9ecb73f010161e1a",
+      "bytes": 3920896,
+      "size": 3920896,
       "profile": "free+pro"
     },
     "lighter-withdraw-linux-amd64": {
