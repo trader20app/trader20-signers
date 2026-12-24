@@ -32,6 +32,13 @@
       "size": 4363264,
       "profile": "free+pro"
     },
+    "lighter-bridge-windows-amd64": {
+      "path": "lighter-bridge-windows-amd64.exe",
+      "sha256": "d6cf1a14fe222fbba41bd923c21ba006dd6a2156c146e547601c099df9583fa9",
+      "bytes": 4631552,
+      "size": 4631552,
+      "profile": "free+pro"
+    },
     "lighter-withdraw-linux-amd64": {
       "path": "lighter-withdraw-linux-amd64",
       "sha256": "87b4305c18373ae1d8edf17a63476bc7395170fe8dd07d83c3554596a134adf1",
